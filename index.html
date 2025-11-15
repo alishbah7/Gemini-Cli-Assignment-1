@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Canva</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: sans-serif;
+            background: linear-gradient(
+                to bottom,
+                #8C2DFE 0%,
+                #5737F6 30%,
+                #4C49EB 55%,
+                #3BAAD9 75%,
+                #1BC6B4 100%
+            );
+            color: white;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+
+
+        header {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 50px;
+            box-sizing: border-box;
+        }
+
+        .logo {
+            font-size: 2.5em;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+            font-size: 0.8em;
+        }
+
+        .auth-buttons button {
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .auth-buttons .signup {
+            padding: 10px 22px;
+            color: white;
+            background: rgba(245, 240, 240, 0.432);
+            backdrop-filter: blur(5px);           
+            -webkit-backdrop-filter: blur(10px);   
+            font-weight: 600;
+        }
+
+
+        .auth-buttons .login {
+            background-color: white;
+            color: black;
+            margin-left: 10px;
+        }
+
+        main {
+            text-align: center;
+            margin-top: 10px;
+        }
+
+        .hero-text {
+            font-size: 7em;
+            letter-spacing: 2px;
+            margin: 0;
+        }
+        .textHidden{
+            display: none;
+        }
+        .textHiddenSmall{
+            display: block;
+        }
+
+        .sub-text {
+            font-size: 1.2em;
+            letter-spacing: 1px;
+        }
+
+        .cta-buttons {
+            margin-top: 40px;
+        }
+
+        .cta-buttons button {
+            border: none;
+            padding: 15px 30px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1em;
+            margin: 0 10px;
+        }
+
+        .cta-buttons .start-designing {
+            background-color: white;
+            color: black;
+        }
+
+        .cta-buttons .explore-launches {
+            background-color: #354a60;
+            color: white;
+        }
+
+        @media (max-width: 768px) {
+            .textHidden{
+                display: block;
+            }
+            .textHiddenSmall{
+                display: none;
+            }
+            header {
+                flex-direction: column;
+                padding: 20px;
+            }
+
+            nav {
+                margin-top: 20px;
+                display: none; /* Hidden for simplicity, would be a hamburger menu in a real scenario */
+            }
+
+            .auth-buttons {
+                margin-top: 20px;
+            }
+
+            .hero-text {
+                font-size: 2em;
+                letter-spacing: 0;
+            }
+
+            .sub-text {
+                font-size: 1em;
+                padding-left: 10px;
+                padding-right: 10px;
+            }
+
+            .cta-buttons {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .cta-buttons button {
+                margin: 10px 0;
+                width: 80%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">𝒞𝒶𝓃𝓋𝒶</div>
+        <nav>
+            <a href="#">Design</a>
+            <a href="#">Product</a>
+            <a href="#">Plans</a>
+            <a href="#">Business</a>
+            <a href="#">Education</a>
+            <a href="#">Help</a>
+        </nav>
+        <div class="auth-buttons">
+            <button class="signup">Sign up</button>
+            <button class="login">Log in</button>
+        </div>
+    </header>
+
+    <main>
+        <h1 class="hero-text">𝖠 𝗇𝖾𝗐 𝖾𝗋𝖺</h1>
+        <h1 class="hero-text">𝗈𝖿 𝗂𝗆𝖺𝗀𝗂𝗇𝖺𝗍𝗂𝗈𝗇</h1>
+        <p class="sub-text textHiddenSmall">Discover a whole new world of skills and tools</p>
+        <p class="sub-text textHiddenSmall">designed to put your imagination to work.</p>
+        <p class="sub-text textHidden">Discover a whole new world of skills and tools designed to put your imagination to work.</p>
+        <div class="cta-buttons">
+            <button class="start-designing">Start designing for free</button>
+            <button class="explore-launches">Explore our launches</button>
+        </div>
+    </main>
+
+
+</body>
+</html>
